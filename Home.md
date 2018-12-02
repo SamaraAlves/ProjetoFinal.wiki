@@ -1,0 +1,1 @@
+O presente projeto estuda modelos de predição do percentual de cumprimento da meta  ao fim do exercício de 2017 para cada funcionário, além de avaliar os desdobramentos dessas metas por nível hierárquico e entender o impacto e as relações entre o cumprimento delas e as regiões e áreas de atuação da Companhia de Bebidas das Américas - Ambev.
